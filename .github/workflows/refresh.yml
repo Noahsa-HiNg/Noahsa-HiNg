@@ -1,0 +1,49 @@
+name: Refresh cyberdeck panels
+
+# Re-renders the SVG panels in /assets from live GitHub data and commits them if anything changed.
+on:
+  schedule:
+    - cron: "23 17 * * *" # daily, 00:23 in Viet Nam (UTC+7)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/refresh.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-cyberdeck
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install font tooling
+        run: pip install fonttools brotli
+
+      - name: Render panels
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/build.py
+
+      - name: Commit if anything changed
+        run: |
+          git add -A assets README.md
+          if git diff --cached --quiet; then
+            echo "Panels already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile panels"
+          git push

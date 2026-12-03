@@ -1,0 +1,56 @@
+{
+  "login": "Noahsa-HiNg",
+  "commit_authors": ["Noahsa-HiNg", "NguyenDinhHieuMakeAI"],
+  "alias": "NOAHSA-HING",
+  "name": "NGUYEN DINH HIEU",
+  "tagline": "AI · DATA · EDGE SYSTEMS",
+  "class": "STUDENT // AI & DATA BUILDER",
+  "focus": "EDGE AI · DATA PIPELINES · ML",
+  "status": "ONLINE · SHIPPING PROJECTS",
+  "mission": "Building AI that runs where the data lives: offline Vietnamese voice control, city-scale traffic forecasts, and notebooks that scrape, clean and predict.",
+  "typing": [
+    "building AI that runs where the data lives",
+    "edge AI // data pipelines // machine learning",
+    "compiling the future, one commit at a time"
+  ],
+  "marquee": "XIN CHÀO // WELCOME TO MY CORNER OF THE NET // AI · DATA · EDGE // ALWAYS BUILDING",
+  "neon": {
+    "vertical": "KARAOKE",
+    "box": "CÀ PHÊ",
+    "small": "PHỞ 24H",
+    "holo": "TRÍ TUỆ NHÂN TẠO"
+  },
+  "projects": [
+    {
+      "repo": "PBL5_DoAnNhaThongMinh",
+      "title": "SMART HOME EDGE AI",
+      "blurb": "Vietnamese voice control that never leaves the house: Vosk speech-to-text and an INT8 JointBERT run on a Raspberry Pi 4, while ESP32 nodes switch relays over MQTT in under 2 seconds.",
+      "tags": ["EDGE AI", "MQTT", "ESP32"]
+    },
+    {
+      "repo": "QuanLyDuAn_GiaoThongDoThi",
+      "title": "URBAN TRAFFIC AI",
+      "blurb": "Live congestion map for 50 Da Nang roads, a 30-minute Random Forest forecast and A* routing around jams. FastAPI, PostgreSQL, Redis and Docker, shipped in five sprints.",
+      "tags": ["ML", "FASTAPI", "DOCKER"]
+    },
+    {
+      "repo": "lap-trinh-thi-dau-lop-9",
+      "title": "CP ROADMAP · GRADE 9",
+      "blurb": "An offline-ready site that teaches competitive C++: 32 topics, 303 linked problems, 431 step-by-step frames and 32 interactive widgets, written by AI agents working in parallel.",
+      "tags": ["C++", "EDTECH", "AGENTS"]
+    },
+    {
+      "repo": "coursera-course-analysis",
+      "title": "COURSERA COURSE INTEL",
+      "blurb": "Scraped 1,000+ courses through Coursera's GraphQL API, dug into what makes a course popular, and trained a model that predicts its review count.",
+      "tags": ["SCRAPING", "EDA", "ML"]
+    }
+  ],
+  "stack": [
+    { "id": "CORE.LANG", "color": "red", "items": ["Python", "C++", "Java", "C#", "TypeScript", "Kotlin"] },
+    { "id": "AI.DATA", "color": "cyan", "items": ["scikit-learn", "JointBERT", "Vosk STT", "ONNX", "Jupyter"] },
+    { "id": "EDGE.IOT", "color": "yellow", "items": ["Raspberry Pi", "ESP32", "MQTT", "PlatformIO"] },
+    { "id": "BACKEND.OPS", "color": "magenta", "items": ["FastAPI", "PostgreSQL", "Redis", "Docker", "Streamlit", "Linux"] },
+    { "id": "PENDING.INSTALL", "color": "dim", "pending": true, "items": ["Kafka", "Spark Streaming", "Iceberg", "RAG"] }
+  ]
+}
